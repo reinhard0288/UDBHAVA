@@ -1,0 +1,8 @@
+{
+  "name": "Studio Udbhava",
+  "description": "Premium luxury architecture and interior design studio portfolio featuring immersive storytelling and an AI-powered space concept generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
